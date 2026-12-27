@@ -1,0 +1,96 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "dev.drtheo",
+    "module": "multidim",
+    "version": "2.2.0+1.21.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "multidim-2.2.0+1.21.1.jar",
+          "url": "multidim-2.2.0+1.21.1.jar",
+          "size": 50209,
+          "sha512": "ba30f58ed5e257c46cab195f5745f2816d94bc9f55fd1a2e7da8ab5b786b8ab274bbde64a8d10956f37047755480ef1fff271bab60486ea12f1d166bbdc05979",
+          "sha256": "15710767b9ab94f8e90b74f315bcd8efa85708d7054a0e0ebf16cfb405f30613",
+          "sha1": "7036c4797bd21de22abeedc032dd01780aaf5b65",
+          "md5": "78c71e3917bed7b3102eabee8856c81d"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "net.fabricmc",
+          "module": "fabric-loader",
+          "version": {
+            "requires": "0.20.1"
+          }
+        },
+        {
+          "group": "net.fabricmc.fabric-api",
+          "module": "fabric-api",
+          "version": {
+            "requires": "0.116.19+1.21.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "multidim-2.2.0+1.21.1.jar",
+          "url": "multidim-2.2.0+1.21.1.jar",
+          "size": 50209,
+          "sha512": "ba30f58ed5e257c46cab195f5745f2816d94bc9f55fd1a2e7da8ab5b786b8ab274bbde64a8d10956f37047755480ef1fff271bab60486ea12f1d166bbdc05979",
+          "sha256": "15710767b9ab94f8e90b74f315bcd8efa85708d7054a0e0ebf16cfb405f30613",
+          "sha1": "7036c4797bd21de22abeedc032dd01780aaf5b65",
+          "md5": "78c71e3917bed7b3102eabee8856c81d"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "multidim-2.2.0+1.21.1-sources.jar",
+          "url": "multidim-2.2.0+1.21.1-sources.jar",
+          "size": 16568,
+          "sha512": "5dff15e1ab0e4a0d05535a624d579a6789ac8f46f8dd7f4d1902e3b63bca8096217938bb5f7b9801187ae8ece2af64cabf93c745a9816d0d60b85cdf16daabc7",
+          "sha256": "eba5d85c25bf07169b1bdb66e676c23c176fdedd7522ae3c3d51d0b541e7315e",
+          "sha1": "b5cfce5dde868e78af0d4632464a33882d39be97",
+          "md5": "1b674f5ef67baa2f01385e2a4e32800e"
+        }
+      ]
+    }
+  ]
+}
